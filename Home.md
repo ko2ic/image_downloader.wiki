@@ -58,9 +58,9 @@ Probably commented out ```use_frameworks!```.
 Please don't do that.    
 
 If you have to comment out, most of the library lacks support. For Example, flutter_twitter_login.   
-In this case, it is better to use here because there is PullRequest .   
+In this case, it is better to use here because there is Pull Request .   
 
-If there is an application that is not supported, let's put out a PullRequet.
+If there is an application that is not supported, let's put out a Pull Requet.
 
 ## The resource could not be loaded because the App Transport Security policy requires the use of a secure connection."
 
@@ -84,4 +84,6 @@ error: resource android:attr/ttcIndex not found.
   
 Please update your app's version on ```build.gradle```.
 
+### Use a library that does not use AndroidX
 
+Please use v.0.9.2.
