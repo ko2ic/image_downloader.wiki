@@ -68,3 +68,20 @@ This happens when url is http.
 It is the specification that is App Transport Security policy(ATS) of ios.   
 
 Please refer to [here](https://stackoverflow.com/questions/30731785/how-do-i-load-an-http-url-with-app-transport-security-enabled-in-ios-9).
+
+## Android
+
+### compileSdkVersion is old
+
+Most of the questions on Android are for older versions. 
+
+For example, I get the following error
+
+```
+error: resource android:attr/fontVariationSettings not found. 
+error: resource android:attr/ttcIndex not found.
+```
+  
+Please update your app's version on ```build.gradle```.
+
+
