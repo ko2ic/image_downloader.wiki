@@ -62,3 +62,9 @@ In this case, it is better to use here because there is PullRequest .
 
 If there is an application that is not supported, let's put out a PullRequet.
 
+## The resource could not be loaded because the App Transport Security policy requires the use of a secure connection."
+
+This happens when url is http.   
+It is the specification that is App Transport Security policy(ATS) of ios.   
+
+Please refer to [here](https://stackoverflow.com/questions/30731785/how-do-i-load-an-http-url-with-app-transport-security-enabled-in-ios-9).
