@@ -2,6 +2,8 @@
 
 ## ios 
 
+### Your AppDelegate is the case of Objective-C
+
 If you did not select swift in Platform channel language, you will see one of the following errors.
 
 ```
@@ -49,3 +51,14 @@ Basically this is just OK, but if it doesn't work it's better to do the followin
 
 I made a working sample so please refer to it.
 https://github.com/ko2ic/sample_image_downloder_objc
+
+## ```'image_downloader/image_downloader-Swift.h' file not found```, though AppDelegate is Swift
+
+Probably commented out ```use_frameworks!```.   
+Please don't do that.    
+
+If you have to comment out, most of the library lacks support. For Example, flutter_twitter_login.   
+In this case, it is better to use here because there is PullRequest .   
+
+If there is an application that is not supported, let's put out a PullRequet.
+
