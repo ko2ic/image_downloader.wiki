@@ -62,13 +62,6 @@ In this case, it is better to use here because there is Pull Request .
 
 If there is an application that is not supported, let's put out a Pull Requet.
 
-## The resource could not be loaded because the App Transport Security policy requires the use of a secure connection."
-
-This happens when url is http.   
-It is the specification that is App Transport Security policy(ATS) of ios.   
-
-Please refer to [here](https://stackoverflow.com/questions/30731785/how-do-i-load-an-http-url-with-app-transport-security-enabled-in-ios-9).
-
 ## In case of ```BUILD FAILED``` with ```Simulator deployment target is set to 7.0``` warning
 
 What to do if you get the following error:
@@ -90,8 +83,15 @@ Xcode's output:
     note: Using new build systemnote: Planning buildnote: Constructing build description
 ```
 
-Please add ```use_frameworks!``` in Podfile.
-Because it is the default, you usually do not need to add anything. However, in some cases it may not be.
+Please add ```use_frameworks!``` in Podfile.    
+It is usually written, but it may not be for some reason.
+
+## The resource could not be loaded because the App Transport Security policy requires the use of a secure connection."
+
+This happens when url is http.   
+It is the specification that is App Transport Security policy(ATS) of ios.   
+
+Please refer to [here](https://stackoverflow.com/questions/30731785/how-do-i-load-an-http-url-with-app-transport-security-enabled-in-ios-9).
 
 ## Android
 
