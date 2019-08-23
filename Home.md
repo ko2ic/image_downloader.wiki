@@ -69,6 +69,30 @@ It is the specification that is App Transport Security policy(ATS) of ios.
 
 Please refer to [here](https://stackoverflow.com/questions/30731785/how-do-i-load-an-http-url-with-app-transport-security-enabled-in-ios-9).
 
+## In case of ```BUILD FAILED``` with ```Simulator deployment target is set to 7.0``` warning
+
+What to do if you get the following error:
+
+```
+Launching lib / main.dart on iPhone Xʀ in debug mode ...
+Running pod install ...
+Running Xcode build ...
+Xcode build done. 19.6s
+Failed to build iOS app
+Error output from Xcode build:
+↳
+    ** BUILD FAILED **
+
+Xcode's output:
+↳
+    warning: The iOS Simulator deployment target is set to 7.0, but the range of supported deployment target versions for this platform is 8.0 to 12.4.99. (in target 'Flutter')
+    1 error generated.
+    note: Using new build systemnote: Planning buildnote: Constructing build description
+```
+
+Please add ```use_frameworks!``` in Podfile.
+Because it is the default, you usually do not need to add anything. However, in some cases it may not be.
+
 ## Android
 
 ### compileSdkVersion is old
