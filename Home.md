@@ -117,7 +117,6 @@ Please use v.0.9.2.
 For example, I get the following error
 
 ```
-or or a physical Android device, I get the following error that won't let the build finish:
 ...
 android/src/main/kotlin/com/ko2ic/imagedownloader/ImageDownloaderPlugin.kt: (354, 41): Unresolved reference: random
 ```
