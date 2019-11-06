@@ -121,7 +121,7 @@ For example, I get the following error
 android/src/main/kotlin/com/ko2ic/imagedownloader/ImageDownloaderPlugin.kt: (354, 41): Unresolved reference: random
 ```
 
-This is due to the low Kotlin version of your app.
+This is due to the low Kotlin version(`ext.kotlin_version`) of your app.
 Please refer to the following.
 
 https://github.com/ko2ic/image_downloader/blob/master/example/android/build.gradle
