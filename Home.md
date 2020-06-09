@@ -111,3 +111,17 @@ Please update your app's version on ```build.gradle```.
 ### Use a library that does not use AndroidX
 
 Please use v.0.9.2.
+
+### Compilation error in Kotlin (random)
+
+For example, I get the following error
+
+```
+...
+android/src/main/kotlin/com/ko2ic/imagedownloader/ImageDownloaderPlugin.kt: (354, 41): Unresolved reference: random
+```
+
+This is due to the low Kotlin version(`ext.kotlin_version`) of your app.
+Please refer to the following.
+
+https://github.com/ko2ic/image_downloader/blob/master/example/android/build.gradle
